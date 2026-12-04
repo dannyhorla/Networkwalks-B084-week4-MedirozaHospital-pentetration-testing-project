@@ -411,3 +411,17 @@ I intend to finalise this report once I attach the full supporting evidence and 
 I completed this assessment as my submission for the NetworkWalks Week 4 Penetration Testing Project, Batch 084, against the lab target identified as Mediroza General Hospital (`medirozahospital.com`). The seven findings, their severity ratings, and the remediation recommendations above reflect the testing I personally carried out and the results I personally observed, using the tools listed in Section 3.
 
 I have not reproduced raw sensitive evidence (recovered passwords, individual salary or shareholder values, or SQL backup contents) in this write-up, and I will attach the supporting redacted evidence and signed authorisation as appendices before treating this as a final deliverable.
+
+
+# 👤 Author
+
+**Adebayo Olaoluwa**\
+Cybersecurity Intern B084
+
+LinkedIn: https://www.linkedin.com/in/adebayo-olaoluwa-4a08b6404?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+
+---
+
+## 📌 Project Information
+
+**Program Name:** Cybersecurity internship at Networkwalks | **Week:** 04 | **Project:** Mediroza hospital penetration testing | **Repository:** GitHub
