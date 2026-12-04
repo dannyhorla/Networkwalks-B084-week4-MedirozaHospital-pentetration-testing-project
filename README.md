@@ -1,4 +1,4 @@
-# MEDIROZA GENERAL HOSPITAL
+# MEDIROZA GENERAL HOSPITAL WEB APPLICATION PENTEST
 ## Penetration Testing Report
 
 **Prepared by:** Adebayo Olaoluwa
@@ -424,4 +424,4 @@ LinkedIn: https://www.linkedin.com/in/adebayo-olaoluwa-4a08b6404?utm_source=shar
 
 ## 📌 Project Information
 
-**Program Name:** Cybersecurity internship at Networkwalks | **Week:** 04 | **Project:** Mediroza hospital penetration testing | **Repository:** GitHub
+**Program Name:** Cybersecurity internship at Networkwalks | **Week:** 04 | **Project:** Mediroza general hospital web application penetration testing | **Repository:** GitHub
