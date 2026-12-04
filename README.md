@@ -393,22 +393,16 @@ I intend to finalise this report once I attach the full supporting evidence and 
 
 ## 10. Evidence Register
 
-I am attaching or referencing the following items before issuing the final report:
-
-### Evidence Register
-
-| Evidence ID | Evidence to Attach |
-|---|---|
-| SS-01 | `robots.txt` inspection result |
-| SS-02 | Patient login page |
-| SS-03 | Redacted authentication response comparison |
-| SS-04 | Redacted SQL injection validation evidence |
-| SS-05 | Approved test portal/report access evidence |
-| SS-06 | Redacted PDF encryption assessment results |
-| SS-07 | Redacted PDF metadata output |
-| SS-08 | Redacted `/old/` directory listing evidence |
-| SS-09 | Redacted evidence confirming the exposed backup's contents, if authorised |
-| SS-10 | Retest evidence after remediation |
+<img width="1349" height="681" alt="Capture robot txt" src="https://github.com/user-attachments/assets/e3822cca-dc1b-460c-a0d2-a9d715c75d4e" />
+<img width="1363" height="744" alt="Capture mediroza web username not found" src="https://github.com/user-attachments/assets/24cf965c-e3c8-4bf2-8bcc-e1ed4288f7b5" />
+<img width="1366" height="708" alt="Capture medweb admin incorrect password" src="https://github.com/user-attachments/assets/f1e3832e-c38a-4501-bb12-4cdffc5a78f5" />
+<img width="1345" height="742" alt="Capture medweb admin sql error" src="https://github.com/user-attachments/assets/965d1def-50f3-4fed-a69b-ad54c20f7a48" />
+<img width="1357" height="719" alt="Capture medweb login succes" src="https://github.com/user-attachments/assets/e9350959-1dd2-4453-ab8f-a0074de2a73d" />
+<img width="1357" height="631" alt="Capture NW hashcalculator" src="https://github.com/user-attachments/assets/551ba502-1dba-44a8-b7cd-16727a51b288" />
+<img width="1354" height="653" alt="Capture NW password cracker" src="https://github.com/user-attachments/assets/42efdfc6-0f46-4a34-a107-8c8f1f8e2ad2" />
+<img width="1357" height="717" alt="Capture qpdf report3" src="https://github.com/user-attachments/assets/2df4a0b7-ae7c-4d65-8aea-df90234804d4" />
+<img width="769" height="34" alt="Capture exiftool report3" src="https://github.com/user-attachments/assets/2d763bb5-85e1-4268-8879-1213889ec78a" />
+<img width="1349" height="242" alt="Capture index of old" src="https://github.com/user-attachments/assets/53d74bc5-67c9-4d0e-9c50-f5b0cf5b06e0" />
 
 ---
 
